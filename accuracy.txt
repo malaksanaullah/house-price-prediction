@@ -1,0 +1,4 @@
+Linear Regression: 0.5464
+Decision Tree: 0.2677
+Random Forest: 0.4907
+Support Vector Regressor: -0.1016
